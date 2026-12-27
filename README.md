@@ -1,12 +1,20 @@
 # tadeumendonca-skills
 
-> **Deprecated as a source (2026-10-12).** The method now lives in
-> [tedeuxx/mhw](https://github.com/tedeuxx/mhw): install it with `mhw install --method`, not this
-> plugin. Method demands start there as Issues labelled `method`. An Issue here titled `[mhw#N]` and
-> carrying the hidden marker `<!-- mhw-issue: tedeuxx/mhw#N -->` is a twin created by the sync, and is
-> changed at its source in mhw. This repository becomes a generated mirror that nobody installs,
-> regenerated weekly from mhw ([ADR-0005](docs/adr/0005-plugin-auto-versions-on-merge.md), 2026-10-12
-> amendment; [mhw#63](https://github.com/tedeuxx/mhw/issues/63), #565).
+> **This repository is retired (2026-12-27). On Claude Code, use [phw](https://github.com/tedeuxx/phw) instead.**
+> phw carries the working method, most of its agents and its protections, and installs from its own marketplace:
+> [how to install it](https://github.com/tedeuxx/phw#readme). phw has no licence yet: ask its owner before you use it.
+> It does not cover Codex or Kiro, and nothing replaces this plugin there.
+>
+> Do not install this plugin. If you have it, remove it, because its hooks and skills can clash with phw's: run
+> `claude plugin uninstall tadeumendonca-skills@tadeumendonca`, and take it out of the `.claude/settings.json` of any
+> project that enables it.
+>
+> Seven skills are not part of phw and stay here only as they were: `backend`, `cloud-infrastructure`, `devops`,
+> `frontend`, `content-publishing`, `published-voice` and `funnel-review`. So do two agents, `content-writer` and
+> `content-reviewer`.
+>
+> Nothing here is maintained or regenerated any more. Everything below is the last README of this plugin, kept as
+> history: its commands, counts and links describe v4.0.1 and may no longer work.
 
 > A **Claude Code harness configuration**: the personas, permission hooks and skill library that make
 > an agent's work reviewable — so "the agent finished" and "the work is done" stop being the same claim.

@@ -1220,3 +1220,25 @@ dispatch is the owner's.
 Arm: **introduces a new tool-class** (a regeneration script with its own CI step) and **alters a
 previously-recorded decision**: the 2026-10-12 amendment described this repository as a mirror, and
 under Q1 it is a mirror plus four carriers it maintains. Nothing above is rewritten.
+
+## 2026-12-27 amendment — the repository is retired, and phw replaces it (tedeuxx/phw#838)
+
+**Status unchanged (accepted), as the record of how this repository published.** The mirror and the weekly regeneration
+end. This replaces the 2026-10-12 and 2026-10-18 amendments above, which stay as history.
+
+**The owner's decision, 2026-12-27**, recorded on [tedeuxx/phw#838](https://github.com/tedeuxx/phw/issues/838#issuecomment-8120295089):
+*«I decided to retire tedeuxx/tadeumendonca-skills. It is no longer a mirror of phw and is no longer regenerated every
+week. This replaces the 2026-10-12 and 2026-10-18 amendments of its ADR-0005. phw is the successor.»*
+
+- **The successor is tedeuxx/phw**, the repository that was called mhw. It installs from its own marketplace, on Claude
+  Code only. Nothing replaces this plugin on Codex or Kiro.
+- **What phw does not carry stays here only as it was:** the skills `backend`, `cloud-infrastructure`, `devops`,
+  `frontend`, `content-publishing`, `published-voice` and `funnel-review`, and the agents `content-writer` and
+  `content-reviewer`.
+- **`scripts/mhw-regenerate.py` is not run again.** It stays as the record of how the last copies were made.
+- **The merge that carries this amendment still publishes a patch**, by the decision above. The owner then archives the
+  repository: it stays public and readable, and nothing can change in it.
+
+### Significance
+
+Arm: **alters a previously-recorded decision**, the two amendments named above.

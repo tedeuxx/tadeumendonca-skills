@@ -449,6 +449,7 @@ typed forms (~~thirteen~~ before the four rites became skills) — `autonomy on`
 marketplace is just a metadata file the consumer points at.
 
 **Consume it in a repo (`tadeumendonca-io`)** — add the marketplace from this git + install:
+*(Retired 2026-12-27: do not install this plugin. See the notice in `README.md`.)*
 
 ```bash
 claude plugin marketplace add tedeuxx/tadeumendonca-skills
