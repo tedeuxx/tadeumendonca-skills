@@ -18,7 +18,7 @@ successor is tedeuxx/phw, the repository that was called mhw; `README.md` says w
 `content-writer` and `content-reviewer`.
 
 - **A request about the method, its agents or its protections is an Issue in tedeuxx/phw.** Do not open it here, and do not
-  change a skill, an agent or a hook here.
+  change a skill, an agent or a hook here, except for the retirement itself.
 - **Do not run `scripts/mhw-regenerate.py`.** The copies here stay as the last regeneration left them.
 - **The floor and the standing rules below still bind any session that works here**, until the repository is archived.
   The rest of this file describes the plugin as it was last maintained.

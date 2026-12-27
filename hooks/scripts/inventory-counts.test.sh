@@ -5775,11 +5775,13 @@ while IFS=$'\t' read -r rc_sec rc_id rc_cls; do
     $rc_id — 'on' is '$rc_on', not an ISO date. A measurement with no date is not re-runnable, it is
     just a number somebody once saw"
   rc_sbody="$(rc_body "$rc_sec")"
-  printf '%s\n' "$rc_sbody" | grep -q '^```' \
+  # A here-string, not `printf | grep -q`: grep leaves at the first match, printf dies on the closed pipe,
+  # and `pipefail` then reports a section that has its fence as one that has none.
+  grep -q '^```' <<< "$rc_sbody" \
     || rc_meas_problems="$rc_meas_problems
     $rc_id — the section carries no fenced block. MEASURED means the command is published beside the
     claim for someone with the machine to re-run; without the fence there is nothing to re-run"
-  printf '%s\n' "$rc_sbody" | grep -qE '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' \
+  grep -qE '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' <<< "$rc_sbody" \
     || rc_meas_problems="$rc_meas_problems
     $rc_id — the section carries no ISO date, so a reader cannot tell how old the figures are"
 done <<< "$rc_marks"
