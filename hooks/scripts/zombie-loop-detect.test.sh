@@ -1235,7 +1235,8 @@ teardown
 view_assoc() { # head_sha · (association body) pairs, in posting order
   vh="$1"; shift
   jq -n --arg h "$vh" '{headRefOid: $h,
-     comments: [$ARGS.positional | _nwise(2) | {authorAssociation: .[0], body: .[1]}]}' \
+     comments: [$ARGS.positional as $p | range(0; $p | length; 2)
+       | {authorAssociation: $p[.], body: $p[. + 1]}]}' \
      --args "$@" > "$root/fix/view.json"
 }
 
