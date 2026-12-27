@@ -10,12 +10,11 @@ sphere: personal
 
 This is a declaration only, recorded in [decision record 0035 of the workstation configuration repository](https://github.com/tedeuxx/mhw/blob/main/docs/adr/0035-workstation-blueprint-reconciliation.md); there is no stop-on-undeclared rule.
 
-## This repository is a generated mirror of tedeuxx/mhw
+## This repository is retired
 
-**Do not install this plugin to get the method.** Since 2026-10-12 its single source is the
-workstation configuration repository, tedeuxx/mhw: install it from there with `mhw install --method`.
-This repository becomes a generated distribution that nobody installs, regenerated from mhw by a weekly
-sprint. The decision is ADR-0005's 2026-10-12 amendment (mhw#63, #565).
+**Since 2026-12-27 nothing here is maintained or regenerated, and nobody should install this plugin.** Its successor is
+tedeuxx/phw, the repository that was called mhw: the working method, its agents and its protections are changed there and
+install from its own marketplace. The rest of this file, the points below included, describes the last maintained state.
 
 - **Method demands start in tedeuxx/mhw**, as Issues labelled `method`. Do not open them here.
 - **An Issue here titled `[mhw#N]` and carrying the hidden marker `mhw-issue` is a twin created by the
