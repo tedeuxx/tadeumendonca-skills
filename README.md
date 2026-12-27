@@ -1,12 +1,17 @@
 # tadeumendonca-skills
 
-> **This repository is retired (2026-12-27). Use [phw](https://github.com/tedeuxx/phw) instead.**
-> phw carries the working method, its agents and its protections, and installs from its own marketplace:
-> [how to install it](https://github.com/tedeuxx/phw#readme). Do not install this plugin. If you have it, remove it:
-> its hooks and skills can clash with phw's.
+> **This repository is retired (2026-12-27). On Claude Code, use [phw](https://github.com/tedeuxx/phw) instead.**
+> phw carries the working method, most of its agents and its protections, and installs from its own marketplace:
+> [how to install it](https://github.com/tedeuxx/phw#readme). phw has no licence yet: ask its owner before you use it.
+> It does not cover Codex or Kiro, and nothing replaces this plugin there.
 >
-> Four skills are not part of phw and stay here only as they were: `backend`, `cloud-infrastructure`, `devops` and
-> `frontend`.
+> Do not install this plugin. If you have it, remove it, because its hooks and skills can clash with phw's: run
+> `claude plugin uninstall tadeumendonca-skills@tadeumendonca`, and take it out of the `.claude/settings.json` of any
+> project that enables it.
+>
+> Seven skills are not part of phw and stay here only as they were: `backend`, `cloud-infrastructure`, `devops`,
+> `frontend`, `content-publishing`, `published-voice` and `funnel-review`. So do two agents, `content-writer` and
+> `content-reviewer`.
 >
 > Nothing here is maintained or regenerated any more. Everything below is the last README of this plugin, kept as
 > history: its commands, counts and links describe v4.0.1 and may no longer work.

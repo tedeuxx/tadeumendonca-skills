@@ -12,21 +12,16 @@ This is a declaration only, recorded in [decision record 0035 of the workstation
 
 ## This repository is retired
 
-**Since 2026-12-27 nothing here is maintained or regenerated, and nobody should install this plugin.** Its successor is
-tedeuxx/phw, the repository that was called mhw: the working method, its agents and its protections are changed there and
-install from its own marketplace. The rest of this file, the points below included, describes the last maintained state.
+**Since 2026-12-27 nothing here is maintained or regenerated, and nobody should install this plugin.** Its
+successor is tedeuxx/phw, the repository that was called mhw; `README.md` says which harness it covers. phw does not carry seven of the skills here (`backend`,
+`cloud-infrastructure`, `devops`, `frontend`, `content-publishing`, `published-voice`, `funnel-review`) nor the agents
+`content-writer` and `content-reviewer`.
 
-- **Method demands start in tedeuxx/mhw**, as Issues labelled `method`. Do not open them here.
-- **An Issue here titled `[mhw#N]` and carrying the hidden marker `mhw-issue` is a twin created by the
-  sync.** Change it at its source in mhw; an edit made here is overwritten by the next sync.
-- The duplicate protections stay until mhw's deny-floor slice ships.
-- **Generated from mhw: never edit by hand.** `agents/`, `commands/`, every skill under `skills/` except
-  the four kept here, the mhw scripts under `scripts/`, the manifest's skill list and `powers/` are the
-  output of `scripts/mhw-regenerate.py` at one mhw release tag, recorded in `.mhw-regenerated`. Change
-  them in mhw, then regenerate. The four skills kept here are `backend`, `cloud-infrastructure`, `devops`
-  and `frontend` (owner's ruling on mhw#191); they, `hooks/`, the scripts this repository authors and
-  the plugin's own tests are maintained here, and the regeneration never writes or deletes a file it
-  did not generate.
+- **A request about the method, its agents or its protections is an Issue in tedeuxx/phw.** Do not open it here, and do not
+  change a skill, an agent or a hook here.
+- **Do not run `scripts/mhw-regenerate.py`.** The copies here stay as the last regeneration left them.
+- **The floor and the standing rules below still bind any session that works here**, until the repository is archived.
+  The rest of this file describes the plugin as it was last maintained.
 
 ## The budget, and how a harness finds this file
 
