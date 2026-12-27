@@ -2,7 +2,7 @@
 # tadeumendonca-skills — Kiro Power
 
 > **This package is retired (2026-12-27). Do not install it.** Nothing replaces it on Kiro. On Claude Code, use
-> [phw](https://github.com/tedeuxx/phw), which has no licence yet: ask its owner before you use it. Everything below is
+> `tedeuxx/phw`, which has no licence yet: ask its owner before you use it. Everything below is
 > kept as history and may no longer work.
 
 This directory is the **Kiro Power** package root for
